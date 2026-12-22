@@ -1,14 +1,65 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Billstub: bill reminders</title>
-<meta name="description" content="Billstub keeps every bill, its due date, and whether it is paid in one list, with a reminder before each one. No account, no bank login, no ads.">
-<link rel="stylesheet" href="./style.css"></head>
-<body><main>
-<header><a href="./">Billstub</a></header>
-<h1>Every bill, when it's due, and whether it's paid.</h1>
-<p class="lead">Add your bills once. Billstub shows what is late, what is due this week, and what comes later, and reminds you the day before each one.</p>
-<p>Unlimited bills are free with no time limit. Billstub Pro is a one-time purchase. No account. No bank login. No ads. No tracking. Your bills stay on the device where you enter them.</p>
-<nav aria-label="Get Billstub"><a href="https://apps.apple.com/us/app/billstub-bill-reminders/id6827285497">Get Billstub for iPhone</a><a href="https://apps.microsoft.com/detail/9mxl6xgrrzqq?hl=en-US&amp;gl=US">Get Billstub for Windows</a></nav>
-<nav><a href="support/">Support</a><a href="privacy/">Privacy Policy</a></nav>
-<footer>&copy; 2026 Joseph Simo</footer>
-</main></body></html>
+<meta name="apple-itunes-app" content="app-id=6827285497">
+<link rel="canonical" href="https://joe-simo.github.io/billstub/">
+<title>Billstub | Bill reminders for iPhone</title>
+<meta name="description" content="See what is late, due today and coming up. Unlimited bills are free, and Pro is an optional one-time purchase.">
+<style>:root{--bg:#eef0f8;--surface:#ffffff;--ink:#151a2b;--muted:#4d5368;--accent:#2d3f9e;--on:#ffffff;--band:#dfe3f4;--line:#c5cbe3}@media(prefers-color-scheme:dark){:root{--bg:#0f111a;--surface:#191d2b;--ink:#f3f4fa;--muted:#b4b9cc;--accent:#a3b1ff;--on:#0f111a;--band:#1a1f33;--line:#333a55}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:break-word}
+a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999rem;background:var(--surface);padding:.75rem 1rem}.skip:focus{left:1rem;top:1rem;z-index:2}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+.brand{display:inline-flex;align-items:center;gap:.7rem;min-height:56px;font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;padding-top:.5rem;padding-bottom:3rem}
+h1{font-size:clamp(1.85rem,1.1rem + 3.6vw,3.9rem);line-height:1.06;margin:.25rem 0 .75rem;text-wrap:balance;overflow-wrap:anywhere}
+h2{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.5rem);line-height:1.12;margin:0 0 1rem;text-wrap:balance}
+h3{font-size:1.25rem;margin:0 0 .5rem}p{margin:0 0 1rem;max-width:34rem}
+.lead{font-size:clamp(1rem,.9rem + .5vw,1.35rem);color:var(--muted)}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.25rem;border-radius:12px;background:var(--accent);color:var(--on);font-weight:700;text-decoration:none;text-align:center}
+.cta:hover{text-decoration:underline}
+.alt{display:flex;align-items:center;min-height:44px}
+.offer{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}.offer p{margin:0 0 .25rem}
+figure{margin:0;text-align:center}figure img{display:block;width:100%;max-width:21rem;height:auto;margin:0 auto;border-radius:2.4rem;border:1px solid var(--line);box-shadow:0 24px 48px -24px rgb(0 0 0/.45)}
+figcaption{font-size:.875rem;color:var(--muted);margin:.9rem auto 0;max-width:21rem}
+.stage{background:var(--band);padding:2rem 1rem 1.5rem;border-radius:32px}
+.story{background:var(--surface);border-block:1px solid var(--line);padding:3.5rem 0}
+.story .wrap{display:grid;gap:2.5rem}.story p{color:var(--muted)}
+.gallery{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));align-items:start}
+.pricing{padding-top:3.5rem;padding-bottom:1rem}
+.plans{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.plans>div{background:var(--surface);border:1px solid var(--line);padding:1.5rem}
+.plans ul{list-style:none;padding:0;margin:0}.plans li{padding:.3rem 0}
+.note{color:var(--muted);margin-top:1.5rem;max-width:44rem}
+.again{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem;margin:1.5rem 0 1rem}.alt{font-size:.95rem}
+footer{padding-top:1.5rem;padding-bottom:3rem;color:var(--muted);font-size:.9rem}
+nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}nav a{display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:52rem){.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:4rem;padding-top:2rem;padding-bottom:4.5rem}.story .wrap{grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:center}}
+@media(max-width:22rem){.wrap{padding:0 1rem}}
+h1,h2{letter-spacing:-.025em}.plans>div{border-top:6px solid var(--accent);border-radius:4px}.plans li{border-bottom:1px dashed var(--line);padding:.55rem 0}</style>
+</head>
+<body><a class="skip" href="#main">Skip to main content</a>
+<header class="wrap"><a class="brand" href="./">Billstub</a></header>
+<main id="main" tabindex="-1">
+<div class="hero wrap">
+<div>
+<h1>Every bill, when it&#x27;s due, and whether it&#x27;s paid.</h1>
+<p class="lead">Add each bill once. Billstub lists what is late, what is due today and what comes next, and reminds you the day before.</p>
+<a class="cta" href="https://apps.apple.com/us/app/billstub-bill-reminders/id6827285497">View Billstub on the App Store</a>
+<a class="alt" href="https://apps.microsoft.com/detail/9mxl6xgrrzqq?hl=en-US&amp;gl=US">Billstub for Windows on Microsoft Store</a>
+<div class="offer"><p><strong>Free covers unlimited bills.</strong></p><p>Pro adds a monthly set-aside plan, widgets and your own reminder times.</p></div>
+</div>
+<div class="stage"><figure><img src="shots/home-440.png" srcset="shots/home-440.png 440w, shots/home-880.png 880w" sizes="(min-width: 25rem) 21rem, 85vw" width="440" height="956" fetchpriority="high" alt="Billstub bills screen with a calendar, one electric bill one day late, car insurance due today, and rent, phone and internet coming up"><figcaption>Sample bills in Billstub. This screen is part of the free app.</figcaption></figure></div>
+</div>
+<section class="story" aria-labelledby="proof"><div class="wrap">
+<div><h2 id="proof">Know what to put away each month</h2><p>The set-aside planner turns monthly, yearly and every-few-months bills into one monthly figure, then shows each bill’s share.</p><p>Amounts that change use your typical amount. Billstub does not connect to your bank or move money.</p></div>
+<div class="gallery"><figure><img src="shots/setaside-440.png" srcset="shots/setaside-440.png 440w, shots/setaside-880.png 880w" sizes="(min-width: 25rem) 21rem, 85vw" width="440" height="956" loading="lazy" alt="Billstub set-aside screen showing 2,327 dollars and 86 cents to set aside each month, divided by bill"><figcaption>Sample data. The set-aside planner needs Billstub Pro.</figcaption></figure></div>
+</div></section>
+<section class="pricing wrap" aria-labelledby="plans"><h2 id="plans">Free and Pro</h2>
+<div class="plans"><div><h3>Free</h3><ul><li>Unlimited bills</li><li>Calendar and payment history</li><li>A reminder the day before, at 9:00 AM</li></ul></div><div><h3>Pro, a one-time purchase</h3><ul><li>Your own reminder day and time, plus the due day</li><li>Home Screen and Lock Screen widgets</li><li>Monthly set-aside planner</li><li>Siri and Shortcuts</li><li>CSV export of your payments</li></ul></div></div>
+<p class="note">No account. No bank login. No ads. No tracking. Your bills are stored on the device where you enter them. Device backups and exported files can hold copies.</p>
+<div class="again"><a class="cta" href="https://apps.apple.com/us/app/billstub-bill-reminders/id6827285497">View Billstub on the App Store</a><a class="alt" href="https://apps.microsoft.com/detail/9mxl6xgrrzqq?hl=en-US&amp;gl=US">Billstub for Windows on Microsoft Store</a></div>
+</section>
+</main>
+<footer class="wrap"><nav aria-label="Help and privacy"><a href="support/">Support</a><a href="privacy/">Privacy Policy</a></nav>&copy; 2026 Joseph Simo</footer>
+</body></html>
